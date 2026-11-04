@@ -7,20 +7,26 @@ hidden: true
 
 ## Preprints and Publications
 - Stability conditions on local $\mathbb{P}^3$ (joint with Dongjian Wu, Tianle Mao), in preparation
+- D-equivalence conjecture for hyperkähler varieties of generalized Kummer type (joint with Will Donovan, Chengxi Wang), [arxiv:2611.04118](https://arxiv.org/abs/2611.04118)
+- The Kawatani--Okawa conjecture in dimensions three and four (joint with Dongjian Wu), [arxiv:2610.39838](https://arxiv.org/abs/2610.39838)
+- The derived Picard group of Fukaya categories of closed surfaces (joint with Dongjian Wu), [arxiv:2609.37403](https://arxiv.org/abs/2609.37403)
 - The Global Dimension Function on Stability Manifolds (joint with Dongjian Wu), [arxiv:2608.28187](https://arxiv.org/abs/2608.28187)
 - The $G$-Noncommutative Minimal Model Program (joint with Dongjian Wu), [arxiv:2602.20335](https://arxiv.org/abs/2602.20335)
-- Non-ruledness via Hodge atoms, [Draft](/file/Non-ruled.pdf)
 - Stability conditions on blowups, [arxiv:2503.23682](https://arxiv.org/abs/2503.23682)
 - Stability Conditions on $\mathbb{P}^3$ (joint with Dongjian Wu), [arxiv:2408.00519](https://arxiv.org/abs/2408.00519)
+<!-- - Non-ruledness via Hodge atoms, [Draft](/file/Non-ruled.pdf) -->
 
 ## Talks
-- 2026.05.22 $\mathbb T$-stability conditions and application to local Calabi-Yau varieties, Sun Yat-Sen University
+- 2026.10.16, The Kawatani--Okawa Conjecture in Dimensions Three and Four, Sun Yat-Sen University
+- 2026.05.22, $\mathbb T$-stability conditions and application to local Calabi-Yau varieties, Sun Yat-Sen University
 - 2025.05.15, Bogomolov-type inequalities and Bridgeland stability conditions on threefolds, Kavli IPMU GTM Seminar 
 - 2024.11.27, Global dimension of geometric stability condition, BIMSA-YMSC Geometry and Dynamics Seminar ([Slides](/file/GDSlides.pdf))
 - 2022.11.21, Applications of quasimap theory in enumerative geometry, Tsinghua Preprint Seminar
 - 2022.02.24, Motivic degree zero Donaldson-Thomas invariants, Enumerative Geometry Learning Seminar
 
 ## Seminars and Visitings
+- 2026.10.26-2026.10.30, 2026 Workshop on Algebraic Geometry, Shanghai Center for Mathematical Sciences
+- 2026.09.19, AI for Math Seminar, Sun Yat-sen University
 - 2026.08.02-2026.08.14, 2026 International Summer School of Algebraic Geometry, Shanghai Center for Mathematical Sciences
 - 2026.07.15-2026.07.21, AI4Math Summer School 2026, Zhejiang University
 - 2026.04.20-2026.04.24, Workshop on Symplectic Varieties and Projective Geometry, Morningside Center of Mathematics, Chinese Academy of Sciences
