@@ -17,13 +17,40 @@
     border-radius: 5px;
     margin-left: 1em;
     margin-top: -1em;
-    padding: 0 1em;
+    line-height: 1.5;
+    padding: 0.5em 1em 0;
     color: white;
     font-style: normal;
 }
 
 .thm-body {
     padding: 0 0.7em;
+}
+
+.math-scroll {
+    margin: 30px 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.math-scroll > p {
+    margin: 0;
+}
+
+.math-scroll .katex-display {
+    width: max-content;
+    min-width: 100%;
+    margin: 0;
+    padding: 0.25em 0;
+}
+
+.math-numbered .katex-display {
+    padding-right: 6rem;
+    padding-left: 6rem;
+}
+
+.math-numbered .katex-display > .katex > .katex-html > .tag {
+    right: -6rem;
 }
 
 .thm-block>*:nth-child(2) {
