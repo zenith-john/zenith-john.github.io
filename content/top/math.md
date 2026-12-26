@@ -7,8 +7,11 @@ hidden: true
 
 ## Preprints and Publications
 - Stability conditions on local $\mathbb{P}^3$ (joint with Dongjian Wu, Tianle Mao), in preparation
+- A classification of simple K-equivalences by roof type (joint with Marco Rampazzo), [arxiv:2612.40882](https://arxiv.org/abs/2612.40882)
+- Stably irrational varieties with full exceptional collections (joint with Xun Lin, Shizhuo Zhang), [arxiv:2612.20802](https://arxiv.org/abs/2612.20802)
+- Counterexamples to the inequality part of the DK conjecture in every dimension at least three (joint with Shizhuo Zhang), [arxiv:2612.01502](https://arxiv.org/abs/2612.01502)
 - D-equivalence conjecture for hyperkähler varieties of generalized Kummer type (joint with Will Donovan, Chengxi Wang), [arxiv:2611.04118](https://arxiv.org/abs/2611.04118)
-- The Kawatani--Okawa conjecture in dimensions three and four (joint with Dongjian Wu), [arxiv:2610.39838](https://arxiv.org/abs/2610.39838)
+- Indecomposability of derived categories and nef canonical divisors in dimensions three and four (joint with Dongjian Wu), [arxiv:2610.39838](https://arxiv.org/abs/2610.39838)
 - The derived Picard group of Fukaya categories of closed surfaces (joint with Dongjian Wu), [arxiv:2609.37403](https://arxiv.org/abs/2609.37403)
 - The Global Dimension Function on Stability Manifolds (joint with Dongjian Wu), [arxiv:2608.28187](https://arxiv.org/abs/2608.28187)
 - The $G$-Noncommutative Minimal Model Program (joint with Dongjian Wu), [arxiv:2602.20335](https://arxiv.org/abs/2602.20335)
@@ -17,6 +20,9 @@ hidden: true
 <!-- - Non-ruledness via Hodge atoms, [Draft](/file/Non-ruled.pdf) -->
 
 ## Talks
+- 2026.12.24, Three problems in derived category of algebraic varieties, Xiamen University
+- 2026.12.23, Birational Geometry, Derived Category and some Quantum Cohomology, BIMSA GRASP Seminar
+- 2026.12.16, Birational Geometry, Derived Category and some Quantum Cohomology, Great Bay University
 - 2026.10.16, The Kawatani--Okawa Conjecture in Dimensions Three and Four, Sun Yat-Sen University
 - 2026.05.22, $\mathbb T$-stability conditions and application to local Calabi-Yau varieties, Sun Yat-Sen University
 - 2025.05.15, Bogomolov-type inequalities and Bridgeland stability conditions on threefolds, Kavli IPMU GTM Seminar 
@@ -25,6 +31,8 @@ hidden: true
 - 2022.02.24, Motivic degree zero Donaldson-Thomas invariants, Enumerative Geometry Learning Seminar
 
 ## Seminars and Visitings
+- 2026.12.01-2026.12.05, Contemporary Algebraic Geometry, Sun Yat-sen University
+- 2026.11.20-2026.11.24, Gromov-Witten invariants and related problems, Great Bay University
 - 2026.10.26-2026.10.30, 2026 Workshop on Algebraic Geometry, Shanghai Center for Mathematical Sciences
 - 2026.09.19, AI for Math Seminar, Sun Yat-sen University
 - 2026.08.02-2026.08.14, 2026 International Summer School of Algebraic Geometry, Shanghai Center for Mathematical Sciences
